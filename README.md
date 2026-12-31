@@ -1,6 +1,6 @@
 # Agentflow v9.2.5
 
-Plugin or Git installs tracking `agfnow/agentflow` move to v10 when updated, including by auto-update if enabled. To stay on v9, disable auto-update, remove the original marketplace if present, then install from `agfnow/agv9` main. Do not install both together. The original v9.2.5 tag still checks the original repository. This branch checks agv9.
+Plugin or Git installs tracking `agfnow/agentflow` move to v10 when updated, including by auto-update if enabled. To stay on v9, disable auto-update, remove the original marketplace if present, then install from `agfnow/agentflow-v9` main. Do not install both together. The original v9.2.5 tag still checks the original repository. This branch checks agentflow-v9.
 
 **English** · [繁體中文](README.zh-tw.md)
 
@@ -15,7 +15,7 @@ Use an assistant that can read and edit files and run commands. Choose one insta
 With the [Skills CLI](https://github.com/vercel-labs/skills), run:
 
 ```sh
-npx skills add agfnow/agv9 --skill agentflow
+npx skills add agfnow/agentflow-v9 --skill agentflow
 ```
 
 Choose your assistant when prompted. Installation defaults to this project; add `-g` for global scope.
@@ -25,7 +25,7 @@ The [Skills CLI installer](https://github.com/vercel-labs/skills#install-a-skill
 For the [Claude Code plugin route](https://code.claude.com/docs/en/discover-plugins), enter these commands in Claude Code:
 
 ```text
-/plugin marketplace add agfnow/agv9
+/plugin marketplace add agfnow/agentflow-v9
 /plugin install agentflow@agentflow
 ```
 
@@ -223,7 +223,7 @@ Use the commands below only when the v8 plugin and its marketplace are both decl
 ```sh
 claude plugin uninstall agentflow@agentflow --scope user
 claude plugin marketplace remove agentflow --scope user
-claude plugin marketplace add agfnow/agv9 --scope user
+claude plugin marketplace add agfnow/agentflow-v9 --scope user
 claude plugin install agentflow@agentflow --scope user
 ```
 

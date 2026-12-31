@@ -348,7 +348,7 @@ Shell root defaults to cwd; missing `queue.json` errors. Chat `run-tasks` resolv
 
 `request` is a run-root-relative file path (normally `request.md`); required `request_sha256` preserves its exact preparation-time UTF-8 request. Commit the file with preparation. Missing/empty/unsafe/changed inputs block run/resume before claims; status reports input errors alongside progress. Schema 1 inline requests need explicit conversion, never silent adoption.
 
-The owner-facing host reads top-level `ag.json` `next_update_date` (UTC `YYYY-MM-DD`; missing/null means due). Before that date it makes no release request; when due it checks only the [Agentflow stable feed](https://github.com/agfnow/agv9/releases), then schedules the next check two calendar days later even if lookup fails.
+The owner-facing host reads top-level `ag.json` `next_update_date` (UTC `YYYY-MM-DD`; missing/null means due). Before that date it makes no release request; when due it checks only the [Agentflow stable feed](https://github.com/agfnow/agentflow-v9/releases), then schedules the next check two calendar days later even if lookup fails.
 
 Delegates, isolated looper sessions, off-record exchanges and `full-explore` skip both steps. Agentflow 9 is the stable successor to the aglite beta; Agentflow 8.x is never an upgrade for either. Replacement, including the 9+ transition, still requires approval and preserves source WIP. See [Release check schedule](../references/configuration.md#session-release-check).
 

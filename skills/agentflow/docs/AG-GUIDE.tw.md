@@ -22,7 +22,7 @@ Agentflow 9 穩定版的 skill 名稱是 `agentflow`。本指南說明日常用�
 
 ## 先完成一件小事
 
-依[套件 README](https://github.com/agfnow/agv9#install) 安裝 agentflow，再於專案目錄開啟程式代理並載入 skill。安裝與專案初始化是兩個步驟。
+依[套件 README](https://github.com/agfnow/agentflow-v9#install) 安裝 agentflow，再於專案目錄開啟程式代理並載入 skill。安裝與專案初始化是兩個步驟。
 
 若想先自行建立專案，不必啟動代理：在目標目錄執行 `agf init`，再編輯產生的 `.agentflow/<目錄短名>.devlog.md` 空白提問。命令需要 Node 20+、Git 與可用的 Git 提交身分；若沒有 shell 綁定，可用 `node '<已解析的 skill>/scripts/agf.js' init`。
 
@@ -711,7 +711,7 @@ Copilot 請先看[選擇速查](CHEATSHEET.tw.md#copilot-選擇)。連結的 [Co
 
 先讀保存的結果，若已載入舊整合則重新啟動。舊執行中佇列／stream 需先完成或交接，不能直接變成新 looper 佇列。精確對照見[代理遷移規則](../references/legacy-migration.md)，以及[後續格式維護](../references/upkeep.md#automatic-migration)。
 
-每個主機選一種安裝方式，依[套件 README](https://github.com/agfnow/agv9#install) 的對應方式更新。安裝或更新後請開啟新工作階段。替換前須明確核准能保留未完成修改的具體做法，包含原始碼 checkout 或符號連結安裝。
+每個主機選一種安裝方式，依[套件 README](https://github.com/agfnow/agentflow-v9#install) 的對應方式更新。安裝或更新後請開啟新工作階段。替換前須明確核准能保留未完成修改的具體做法，包含原始碼 checkout 或符號連結安裝。
 
 走讀期間，`full-explore` 會略過版本查詢，保留原定日期。
 

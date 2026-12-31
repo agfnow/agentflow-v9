@@ -350,7 +350,7 @@ Shell 根目錄預設為 cwd；缺少 `queue.json` 會報錯。聊天命令 `run
 
 `request` 是相對於 run-root 的檔案路徑（通常為 `request.md`）；必要的 `request_sha256` 保全準備當時精確的 UTF-8 要求內容。準備時一併 commit 該檔案。輸入缺漏／為空／不安全／遭變更時，在取得所有權宣告前就阻擋執行／續作；status 同時回報輸入錯誤與進度。Schema 1 的內嵌要求須明確轉換，不得默默採納。
 
-面向擁有者的主代理讀取 `ag.json` 頂層的 `next_update_date`（UTC `YYYY-MM-DD`；缺漏／null 代表到期）。該日期前不發出版本查詢；到期時只檢查 [Agentflow 穩定版資訊](https://github.com/agfnow/agv9/releases)，然後將下次檢查排在兩個日曆日後，即使查詢失敗也一樣。
+面向擁有者的主代理讀取 `ag.json` 頂層的 `next_update_date`（UTC `YYYY-MM-DD`；缺漏／null 代表到期）。該日期前不發出版本查詢；到期時只檢查 [Agentflow 穩定版資訊](https://github.com/agfnow/agentflow-v9/releases)，然後將下次檢查排在兩個日曆日後，即使查詢失敗也一樣。
 
 受委派代理、隔離的 looper 工作階段、不留紀錄的互動與 `full-explore` 走讀都會略過查詢與日期更新。Agentflow 9 穩定版接續先前的 aglite beta；Agentflow 8.x 絕不是兩者的升級版本。替換安裝（包括轉移至 9+）仍需核准，並保留來源的未完成工作。參閱[版本檢查（configuration.md，第 39 行）](../references/configuration.md#session-release-check)。
 
