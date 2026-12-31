@@ -8,7 +8,7 @@ Treat this as a migration to a redesigned product. Agentflow 8 configuration and
 
 This public edition compares Agentflow **8.4.15** with **Agentflow 9**, configuration schema **15**. Current source references below belong to this package.
 
-Version 8 is preserved at [`agfnow/agentflow-v8`](https://github.com/agfnow/agentflow-v8); stable v9 uses [`agfnow/agentflow`](https://github.com/agfnow/agentflow). Use the matching repository’s installation instructions. Existing installations must be rebound deliberately; the repository rename alone does not migrate them.
+Version 8 is preserved at [`agfnow/agentflow-v8`](https://github.com/agfnow/agentflow-v8); stable v9 uses [`agfnow/agv9`](https://github.com/agfnow/agv9). Use the matching repository’s installation instructions. Existing installations must be rebound deliberately; the repository rename alone does not migrate them.
 
 This is a source-backed comparison, not proof of a migrated real project, provider reliability, speed or cost improvement. The original twelve comparison topics are retained; migration guidance is refreshed to the current guarded conversion procedure.
 

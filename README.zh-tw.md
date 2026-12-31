@@ -1,5 +1,7 @@
 # Agentflow v9.2.5
 
+從 `agfnow/agentflow` 安裝的外掛或 Git 副本會在更新時升到第 10 版，包括已啟用的自動更新。若要保留第 9 版，請關閉自動更新，移除原有市集來源，再從 `agfnow/agv9` 主分支安裝。請勿同時載入兩版。 原始 v9.2.5 標籤仍向原庫查詢更新，這個分支改查 agv9。
+
 [English](README.md) · **繁體中文**
 
 讓程式代理把需求、決定與答案留在專案裡。下次開啟對話時，就能從紀錄接著做，不必重新交代所有背景。
@@ -13,7 +15,7 @@
 使用 [Skills CLI](https://github.com/vercel-labs/skills) 時，在終端機執行：
 
 ```sh
-npx skills add agfnow/agentflow --skill agentflow
+npx skills add agfnow/agv9 --skill agentflow
 ```
 
 依提示選擇助理。預設安裝在目前專案；要讓各專案共用，請加上 `-g`。
@@ -23,7 +25,7 @@ npx skills add agfnow/agentflow --skill agentflow
 要用 [Claude Code 外掛](https://code.claude.com/docs/en/discover-plugins)，在 Claude Code 輸入：
 
 ```text
-/plugin marketplace add agfnow/agentflow
+/plugin marketplace add agfnow/agv9
 /plugin install agentflow@agentflow
 ```
 
@@ -221,7 +223,7 @@ v8 與 v9 都使用 `agentflow@agentflow`。先在 `/plugin` → Installed 確�
 ```sh
 claude plugin uninstall agentflow@agentflow --scope user
 claude plugin marketplace remove agentflow --scope user
-claude plugin marketplace add agfnow/agentflow --scope user
+claude plugin marketplace add agfnow/agv9 --scope user
 claude plugin install agentflow@agentflow --scope user
 ```
 

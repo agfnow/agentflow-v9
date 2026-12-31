@@ -22,7 +22,7 @@ Start with the first task below. After that, jump to the section that fits your 
 
 ## Finish your first task
 
-Install agentflow using the [package README](https://github.com/agfnow/agentflow#install), then open your coding agent in the project and load the skill. Installation and project setup are separate steps.
+Install agentflow using the [package README](https://github.com/agfnow/agv9#install), then open your coding agent in the project and load the skill. Installation and project setup are separate steps.
 
 To prepare a project before opening an agent, run `agf init` in its directory, then edit the empty Ask in `.agentflow/<directory-stem>.devlog.md`. It requires Node 20+, Git and a working Git commit identity; without a shell binding, use `node '<resolved-skill>/scripts/agf.js' init`.
 
@@ -711,7 +711,7 @@ Earlier configuration schemas 9–14 upgrade to 15. Missing `saving-mode` or `sa
 
 Read the saved result and restart if old integrations were loaded. Old active queues/streams need completion or handoff before retirement; they do not become new looper queues. Exact mappings are [agent migration rules](../references/legacy-migration.md), with [later-format upkeep](../references/upkeep.md#automatic-migration).
 
-Use one installation route per host and follow that route's updates in the [package README](https://github.com/agfnow/agentflow#install). Open a new session after installation or update. Replacement needs explicit approval of a concrete route that preserves unfinished changes, including source checkouts or symlinked installations.
+Use one installation route per host and follow that route's updates in the [package README](https://github.com/agfnow/agv9#install). Open a new session after installation or update. Replacement needs explicit approval of a concrete route that preserves unfinished changes, including source checkouts or symlinked installations.
 
 During `full-explore`, the host skips the lookup and leaves the scheduled date unchanged.
 
